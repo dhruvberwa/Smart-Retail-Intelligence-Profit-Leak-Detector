@@ -10,9 +10,9 @@ Despite generating **$2.30M** in total revenue across 5,009 orders, overall prof
 ---
 
 ## 🛠️ Tech Stack & Pipeline
-1. **Excel (`02_Data_Cleaning`):** Data deduplication, date standardization, and missing-value validation across 9,994 records.
-2. **SQL Server (`03_SQL_Queries`):** Relational schema setup, YoY growth analysis, regional profitability, and discount-tier aggregations.
-3. **Python (`04_Python_Scripts` & `05_EDA_Analysis`):** Feature engineering (`Discount_Tier`, `Shipping_Days`, `Profit_Status`), exploratory visualizations, and Linear Regression demand forecasting.
+1. **Excel (`02_Excel`):** Data deduplication, date standardization, and missing-value validation across 9,994 records.
+2. **SQL Server (`03_SQL_Server`):** Relational schema setup, YoY growth analysis, regional profitability, and discount-tier aggregations.
+3. **Python (`04_Python` & `05_EDA_Analysis`):** Feature engineering (`Discount_Tier`, `Shipping_Days`, `Profit_Status`), exploratory visualizations, and Linear Regression demand forecasting.
 4. **Power BI (`06_PowerBI`):** Interactive 3-page executive dashboard powered by 12 custom DAX measures (`_Key_Measures`).
 
 ---
@@ -34,21 +34,21 @@ Despite generating **$2.30M** in total revenue across 5,009 orders, overall prof
 
 ## 📸 Dashboard Preview
 ### 1. Executive Overview
-![Executive Overview](08_Screenshots/03_PowerBI_Executive_Summary.png)
+![Executive Overview](08_Screenshots/03_PowerBI_Executive_Summary.png.png)
 
 ### 2. Profit Leak Detector
-![Profit Leak Detector](08_Screenshots/04_PowerBI_Profit_Leak_Detector.png)
+![Profit Leak Detector](08_Screenshots/04_PowerBI_Profit_Leak_Detector.png.png)
 
 ### 3. Inventory & Product Risk
-![Inventory & Product Risk](08_Screenshots/05_PowerBI_Inventory_Product_Risk.png)
+![Inventory & Product Risk](08_Screenshots/05_PowerBI_Inventory_Product_Risk.png.png)
 
 ---
 
 ## 📁 Folder Structure
 - `01_Dataset/` — Raw dataset
-- `02_Data_Cleaning/` — Cleaned CSV/Excel files
-- `03_SQL_Queries/` — SQL Server analytical scripts
-- `04_Python_Scripts/` — EDA & forecasting notebooks
+- `02_Excel/` — Cleaned Excel files
+- `03_SQL_Server/` — SQL Server analytical scripts
+- `04_Python/` — EDA & forecasting Python scripts
 - `05_EDA_Analysis/` — Exported Python charts
 - `06_PowerBI/` — `Smart_Retail_Intelligence.pbix`
 - `08_Screenshots/` — Dashboard & query visual captures
